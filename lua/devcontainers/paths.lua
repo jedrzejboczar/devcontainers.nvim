@@ -137,7 +137,7 @@ local function make_path_mappers(workspace_dir)
                     end
                 end
             else
-                log.warn('Unsupported scheme: %s', uri)
+                log.trace('Unsupported scheme: %s', uri)
             end
         end
     end
